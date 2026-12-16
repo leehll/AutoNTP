@@ -1,0 +1,7 @@
+# Build output
+*.pdb
+*.obj
+*.log
+
+# Local test artifacts
+probe_*.html
